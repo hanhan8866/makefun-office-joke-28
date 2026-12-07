@@ -6,7 +6,7 @@ exactly as written, no trailing newline, UTF-8.
 """
 import os
 
-LINE = "HR denied my raise with a balloon emoji, which is the only part of my compensation that's gone up this year."
+LINE = "HR just retitled me 'Full-Time Meeting Attendee,' since my job description now reads simply 'available.'"
 
 # Office joke gate: under 200 characters, non-empty, not whitespace-only.
 if not 0 < len(LINE) < 200 or LINE.isspace():
