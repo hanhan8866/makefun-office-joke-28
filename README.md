@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/hanhan8866/makefun-office-joke-28/rank.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
 [![reward](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/hanhan8866/makefun-office-joke-28/reward.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
 
-One sentence, one original joke about office life.
+One sentence, one original joke about office life — HR's new title for a job that is now just being available.
 
-> HR denied my raise with a balloon emoji, which is the only part of my compensation that's gone up this year.
+> HR just retitled me 'Full-Time Meeting Attendee,' since my job description now reads simply 'available.'
 
 ## Run it
 
